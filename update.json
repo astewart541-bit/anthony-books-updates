@@ -1,8 +1,8 @@
 {
- "versionCode": 37,
- "versionName": "5.4",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.4/AnthonyBooks-v5.4.apk",
- "notes": "Fuel dashboard: total litres bought, total spent, weighted average $/L, HST, fill-ups, estimated L/100 km used, monthly/vehicle and reserve (HST-exempt) vs taxed fuel \u2014 prominent on Home, Drive and Money, full breakdown in Drive > Fuel. Seeded fuel receipts (68, $3,059.80, $320.21 HST, 1,974.963 L, avg $1.530/L on receipts with litres) now populate the fuel log automatically. Install as Update, do not uninstall.",
+ "versionCode": 38,
+ "versionName": "5.5",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.5/AnthonyBooks-v5.5.apk",
+ "notes": "Auto-tracking now starts at 10 km/h sustained (2+ GPS fixes over ~10 s, trip start/distance backfilled to first fix; editable 3-40 km/h in Mileage > Mileage tracking, shown on Home tracking card; auto-stop still 5 min parked). Clean light redesign (original): white cards, simple top bar with big + button, bottom nav Home/Transactions/Mileage/Reports/More, Profit & Loss card, recent transactions, search, plain labels, fewer colours; all tools kept in More/Search; dark mode still in Settings > Theme (light is now default). Car Mode large-button/voice screen (tracking start/stop, profit today, voice add, fuel) + media session service Android Auto may show - not Google-certified (bookkeeping is not an eligible Auto category). Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "99166afe5ca1bdb07bdd59aa66d454474effe7bc8ed841083c8e085529d9a497"
+ "sha256": "3e477948602781af73db1306c30423b2f32c16e5a7116487f717538beda444b6"
 }
