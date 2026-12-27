@@ -1,8 +1,8 @@
 {
- "versionCode": 33,
- "versionName": "5.0",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.0/AnthonyBooks-v5.0.apk",
- "notes": "QuickBooks sync audit + fix: all 87 QuickBooks expense transactions (Dec 26 export) now in the app individually and marked reviewed; added missing split/freight/meals/miscellaneous ($365.94), replaced supplies/repairs lump sums with individual rows, removed $45.19 Nov 18 double count (Valet car wash = QB repair, kept once). New Money > QB Sync tool shows matched/missing/reviewed counts with one-tap fix. Migration runs once on upgrade. Install as Update, do not uninstall.",
+ "versionCode": 34,
+ "versionName": "5.1",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.1/AnthonyBooks-v5.1.apk",
+ "notes": "Tax side fixed: Tax tab now leads with 2026 year-to-date totals (gross, HST collected, expenses, net, est. owing, by platform) from your seeded Uber/Instacart/DoorDash statements (12 entries, $9,591.16, HST $293.70). Tax Autopilot and Year-End show YTD first; HST Return and Scorecard default to This year instead of quarter/month. Migration re-adds/retags seeded statement income so profile filters cannot hide it. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "cad03be71c088810959d1dc2951456f94f61b79e3a49d28602818d2d85750eaf"
+ "sha256": "df80c63e1f5b025a435849389ae4abc6609a6e212a616948a52780d6b4d8260b"
 }
