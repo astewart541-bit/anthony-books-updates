@@ -1,8 +1,8 @@
 {
- "versionCode": 30,
- "versionName": "4.7",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v4.7/AnthonyBooks-v4.7.apk",
- "notes": "Auto-update URL is now built in \u2014 no pasting needed. App checks daily and prompts when a new version is ready; Check now button in App updates. Install as Update, do not uninstall; data preserved.",
+ "versionCode": 31,
+ "versionName": "4.8",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v4.8/AnthonyBooks-v4.8.apk",
+ "notes": "Cleaner and easier: 4 bottom tabs (Home, Drive, Money, More) with grouped dropdown menus, Home shows today's profit, tax set-aside, tracking status and one-tap actions, Search everything at the top, star tools to pin them to Home, guided setup checklist, bigger simpler forms, professional navy/teal theme, and a plain-English What is this? button on every screen. All features and data kept. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "e02e9bbc6cb404746913c31156664615dda20aef9531e63fdde3e28e785dd8bd"
+ "sha256": "825a6ec56edf6087e98c96c036935f5e374671bf0ed7efda4360a4780f0f9b73"
 }
