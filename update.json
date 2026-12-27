@@ -1,8 +1,8 @@
 {
- "versionCode": 38,
- "versionName": "5.5",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.5/AnthonyBooks-v5.5.apk",
- "notes": "Auto-tracking now starts at 10 km/h sustained (2+ GPS fixes over ~10 s, trip start/distance backfilled to first fix; editable 3-40 km/h in Mileage > Mileage tracking, shown on Home tracking card; auto-stop still 5 min parked). Clean light redesign (original): white cards, simple top bar with big + button, bottom nav Home/Transactions/Mileage/Reports/More, Profit & Loss card, recent transactions, search, plain labels, fewer colours; all tools kept in More/Search; dark mode still in Settings > Theme (light is now default). Car Mode large-button/voice screen (tracking start/stop, profit today, voice add, fuel) + media session service Android Auto may show - not Google-certified (bookkeeping is not an eligible Auto category). Install as Update, do not uninstall.",
+ "versionCode": 39,
+ "versionName": "5.6",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.6/AnthonyBooks-v5.6.apk",
+ "notes": "Average fuel used per drive + map of your drive in trip logs. Every trip row, trip detail, review queue, Home today card, Weekly, live/history Shift and Profit Meter now show estimated litres used + fuel cost for that drive/period, calculated from your own fuel receipts (your average L/100 km used x average $/L paid; per-vehicle rate when that vehicle has enough receipts/reviewed km, otherwise overall). Trip logs: route thumbnail on each GPS trip, tap it or the Drive map button for a full map of your drive - offline canvas map (no internet needed) with green start/red end markers, distance, time and fuel, plus optional street map toggle. Trip detail shows the map preview too. Summary/manual trips with no GPS route say so instead of showing a fake map. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "3e477948602781af73db1306c30423b2f32c16e5a7116487f717538beda444b6"
+ "sha256": "40ebb32e7d0dae48b54c02962d4ec054b8b76249e4667879272f49ddfaaf1477"
 }
