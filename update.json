@@ -1,8 +1,8 @@
 {
- "versionCode": 45,
- "versionName": "6.2",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.2/AnthonyBooks-v6.2.apk",
- "notes": "MapLibre-quality vector map, free, no API key. Tracker spot, trip thumbnails, detail, full map and heat map now use a native vector-tile renderer (OpenFreeMap MVT decoded on-device; the MapLibre SDK cannot merge into this manual build) styled like Google/MapLibre: land/water/parks/buildings, road hierarchy with casings (orange highways, yellow arterials, white minor roads), place and road labels with halos, smooth fractional pinch/drag/double-tap zoom with overzoom past z14, zoom +/- buttons, route + S/E markers, vector tiles cached for offline, light offline route fallback, never a black screen. Open in Google Maps directions/pins kept. Install as Update, do not uninstall.",
+ "versionCode": 46,
+ "versionName": "6.3",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.3/AnthonyBooks-v6.3.apk",
+ "notes": "White-map fix. v6.2's vector map decoded tiles with wrong field numbers, so streets never drew and the map stayed white. Fixed decoder, bad cached tiles are purged and re-downloaded automatically, and a backup street map now draws immediately underneath so the map is never white or black — if tiles are slow or fail you get a Loading message and a tap-Retry banner instead of a blank screen. Route, S/E markers, pinch zoom and Open in Google Maps kept. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "94bdb405c7bb71512621e975b71a91452bfe0d293c02a7738399b25585cfc485"
+ "sha256": "faf2da40f9ba2af5ef0b10d9e67633f9903070af2add86892c0bfe36f6c377ca"
 }
