@@ -1,8 +1,8 @@
 {
- "versionCode": 36,
- "versionName": "5.3",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.3/AnthonyBooks-v5.3.apk",
- "notes": "Trip-log comparison vs QuickBooks: Oct 198 trips/5,636.08 km, Nov 156/8,098.26, Dec 125/8,385.35 = 479 trips/22,119.69 km, plus Sep Uber 270 km = 22,389.69 km reviewed (Highlander 5,906.08, Jeep 16,483.61). Added 72.23 km pending row for 4 unreviewed QuickBooks trips Dec 25-26. QB Sync shows monthly/vehicle/GPS comparison. Install as Update, do not uninstall.",
+ "versionCode": 37,
+ "versionName": "5.4",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.4/AnthonyBooks-v5.4.apk",
+ "notes": "Fuel dashboard: total litres bought, total spent, weighted average $/L, HST, fill-ups, estimated L/100 km used, monthly/vehicle and reserve (HST-exempt) vs taxed fuel \u2014 prominent on Home, Drive and Money, full breakdown in Drive > Fuel. Seeded fuel receipts (68, $3,059.80, $320.21 HST, 1,974.963 L, avg $1.530/L on receipts with litres) now populate the fuel log automatically. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "9eb0d4a3e79893504b56d76b46bc92bdf71e6ae121db4bc09f45862db0711aae"
+ "sha256": "99166afe5ca1bdb07bdd59aa66d454474effe7bc8ed841083c8e085529d9a497"
 }
