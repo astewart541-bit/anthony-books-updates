@@ -1,8 +1,8 @@
 {
- "versionCode": 46,
- "versionName": "6.3",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.3/AnthonyBooks-v6.3.apk",
- "notes": "White-map fix. v6.2's vector map decoded tiles with wrong field numbers, so streets never drew and the map stayed white. Fixed decoder, bad cached tiles are purged and re-downloaded automatically, and a backup street map now draws immediately underneath so the map is never white or black — if tiles are slow or fail you get a Loading message and a tap-Retry banner instead of a blank screen. Route, S/E markers, pinch zoom and Open in Google Maps kept. Install as Update, do not uninstall.",
+ "versionCode": 47,
+ "versionName": "6.4",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.4/AnthonyBooks-v6.4.apk",
+ "notes": "Start/stop street addresses from GPS + sidebar menu + cleaner layout. Trips now show where you started and stopped (e.g. 84 Lynden Road, Brantford) in the trip list, trip detail, drive map and under the Home tracker map (live: Start + Now), looked up free from OpenStreetMap, cached on the phone so each spot is looked up once, coordinates shown offline; addresses also save on the trip and in the trips CSV. New \u2630 menu (top-left): Favourites, Drive, Money, Tax, Tools, Settings \u2014 essentials first, advanced tools collapsed, search and star-to-pin inside, less scrolling. Header is compact (menu/search/help/+), colour kept, bottom nav unchanged, no tools lost. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "faf2da40f9ba2af5ef0b10d9e67633f9903070af2add86892c0bfe36f6c377ca"
+ "sha256": "c2b5267e3432d04c1404836ba3030ee42e4ff22dd3a1a5080b5a1ed368c2fde8"
 }
