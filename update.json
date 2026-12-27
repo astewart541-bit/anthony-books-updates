@@ -1,8 +1,8 @@
 {
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v4.6/AnthonyBooks-v4.6.apk",
+ "versionCode": 30,
+ "versionName": "4.7",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v4.7/AnthonyBooks-v4.7.apk",
+ "notes": "Auto-update URL is now built in \u2014 no pasting needed. App checks daily and prompts when a new version is ready; Check now button in App updates. Install as Update, do not uninstall; data preserved.",
  "mandatory": false,
- "notes": "Self-test fixes (77/80 -> expected 80/80 with update checks off, 79/80 + 1 warning if auto-check on with no URL): (1) Trash restore FAIL fixed: restore actually saved the record, but the confirmation Toast ran on the self-test background thread and threw, so it reported FAILED. Toast now posts to the UI thread; restore verifies the insert before removing the trash row. Self-test now round-trips expense+income+trip checking amount/HST/category/vehicle/profile/reviewed, and verifies 30-day purge keeps fresh items and removes >30-day items. (2) Update manifest URL warning: now PASS when no URL is set and automatic checks are off (manual updates by choice); warns only when auto-check is on with no URL, with one-tap fix to More > Updates GitHub Releases wizard (generates URL + update.json template). No fake URL. (3) Receipt scan parser warning fixed: parser was correct; test compared station case-sensitively ('PIONEER' vs 'Pioneer'). Test now also checks price/L, date, payment and confidence. Install as Update, do not uninstall; data preserved. Not device-tested.",
- "sha256": "f40796f959a7425ff23018c372c027c42b30a13287c80d289d9ccc83b7a8b8bb",
- "versionCode": 29,
- "versionName": "4.6"
+ "sha256": "e02e9bbc6cb404746913c31156664615dda20aef9531e63fdde3e28e785dd8bd"
 }
