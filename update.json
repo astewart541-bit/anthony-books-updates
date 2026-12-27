@@ -1,8 +1,8 @@
 {
- "versionCode": 34,
- "versionName": "5.1",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.1/AnthonyBooks-v5.1.apk",
- "notes": "Tax side fixed: Tax tab now leads with 2026 year-to-date totals (gross, HST collected, expenses, net, est. owing, by platform) from your seeded Uber/Instacart/DoorDash statements (12 entries, $9,591.16, HST $293.70). Tax Autopilot and Year-End show YTD first; HST Return and Scorecard default to This year instead of quarter/month. Migration re-adds/retags seeded statement income so profile filters cannot hide it. Install as Update, do not uninstall.",
+ "versionCode": 35,
+ "versionName": "5.2",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.2/AnthonyBooks-v5.2.apk",
+ "notes": "Tax Autopilot now leads with one explicit card: TOTAL OWING TO GOVERNMENT, HST collected (2026 total and since Nov 9 registration), ITCs from reviewed receipts, HST net owing/refund, income tax est., CPP est., total breakdown, set aside saved and still to save. Same breakdown on the Tax tab. Nothing hidden in detail. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "df80c63e1f5b025a435849389ae4abc6609a6e212a616948a52780d6b4d8260b"
+ "sha256": "48065afc5283b5442289ab114613e16d5785c30a45c555a9d44d8d8453c3dc63"
 }
