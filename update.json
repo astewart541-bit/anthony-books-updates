@@ -1,8 +1,8 @@
 {
- "versionCode": 39,
- "versionName": "5.6",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.6/AnthonyBooks-v5.6.apk",
- "notes": "Average fuel used per drive + map of your drive in trip logs. Every trip row, trip detail, review queue, Home today card, Weekly, live/history Shift and Profit Meter now show estimated litres used + fuel cost for that drive/period, calculated from your own fuel receipts (your average L/100 km used x average $/L paid; per-vehicle rate when that vehicle has enough receipts/reviewed km, otherwise overall). Trip logs: route thumbnail on each GPS trip, tap it or the Drive map button for a full map of your drive - offline canvas map (no internet needed) with green start/red end markers, distance, time and fuel, plus optional street map toggle. Trip detail shows the map preview too. Summary/manual trips with no GPS route say so instead of showing a fake map. Install as Update, do not uninstall.",
+ "versionCode": 40,
+ "versionName": "5.7",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.7/AnthonyBooks-v5.7.apk",
+ "notes": "Smooth live km counter + clean polish + daily diagnostic log. While auto-tracking, distance counts up slowly and steadily between GPS fixes instead of jumping (Home Current drive, Car Mode, tracking notification; smoothed km/h; never backwards, max 40 m ahead of GPS, pauses when stopped; saved trip km stays exact). Cleaner professional look: consistent spacing, cards and buttons, headings without decorative emoji, ripple touch feedback, gentle tab transitions, clean empty/loading states \u2014 all features kept. New Daily Log (More > Daily Log): auto self-test/diagnostics once a day, sanitized log kept 30 days (no personal/financial/location details), daily prompt notification, one-tap Send daily log to Muse via share sheet (Android cannot send silently), plus the 7-day test plan with auto-checks and checkboxes. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "40ebb32e7d0dae48b54c02962d4ec054b8b76249e4667879272f49ddfaaf1477"
+ "sha256": "d717894c8194c3981cc142844a318616e444e5d64116388bb95a0ddafcf34aed"
 }
