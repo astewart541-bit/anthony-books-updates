@@ -1,8 +1,8 @@
 {
- "versionCode": 47,
- "versionName": "6.4",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.4/AnthonyBooks-v6.4.apk",
- "notes": "Start/stop street addresses from GPS + sidebar menu + cleaner layout. Trips now show where you started and stopped (e.g. 84 Lynden Road, Brantford) in the trip list, trip detail, drive map and under the Home tracker map (live: Start + Now), looked up free from OpenStreetMap, cached on the phone so each spot is looked up once, coordinates shown offline; addresses also save on the trip and in the trips CSV. New \u2630 menu (top-left): Favourites, Drive, Money, Tax, Tools, Settings \u2014 essentials first, advanced tools collapsed, search and star-to-pin inside, less scrolling. Header is compact (menu/search/help/+), colour kept, bottom nav unchanged, no tools lost. Install as Update, do not uninstall.",
+ "versionCode": 48,
+ "versionName": "6.5",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.5/AnthonyBooks-v6.5.apk",
+ "notes": "Crash fix: v6.4 added start/stop address columns but did not bump the database version, so upgraded phones crashed reading trips. v6.5 migrates the database properly (v14), keeps all records, and adds a crash guard: a bad screen now shows Safe mode with Home/Self Test instead of crashing. Sidebar menu and GPS addresses are guarded too. Install as Update, do not uninstall \u2014 your data stays.",
  "mandatory": false,
- "sha256": "c2b5267e3432d04c1404836ba3030ee42e4ff22dd3a1a5080b5a1ed368c2fde8"
+ "sha256": "ebad1ffe6151670369a685a0f9236d59d3e2bd9fec76bef0d71a03ab86c23133"
 }
