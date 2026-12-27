@@ -1,8 +1,8 @@
 {
- "versionCode": 40,
- "versionName": "5.7",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.7/AnthonyBooks-v5.7.apk",
- "notes": "Smooth live km counter + clean polish + daily diagnostic log. While auto-tracking, distance counts up slowly and steadily between GPS fixes instead of jumping (Home Current drive, Car Mode, tracking notification; smoothed km/h; never backwards, max 40 m ahead of GPS, pauses when stopped; saved trip km stays exact). Cleaner professional look: consistent spacing, cards and buttons, headings without decorative emoji, ripple touch feedback, gentle tab transitions, clean empty/loading states \u2014 all features kept. New Daily Log (More > Daily Log): auto self-test/diagnostics once a day, sanitized log kept 30 days (no personal/financial/location details), daily prompt notification, one-tap Send daily log to Muse via share sheet (Android cannot send silently), plus the 7-day test plan with auto-checks and checkboxes. Install as Update, do not uninstall.",
+ "versionCode": 41,
+ "versionName": "5.8",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.8/AnthonyBooks-v5.8.apk",
+ "notes": "More colour \u2014 the background was too light. New Colourful theme is now the default: rich navy/teal gradient header and bottom nav, teal/blue/aqua tinted gradient background (no plain white), navy/teal Profit & Loss hero, coloured tinted cards and tiles, and buttons back in their own colours (orange fuel, purple scan, blue earnings, pink tax) instead of all green. Dark text stays readable on the tints. Prefer plain? Settings > Theme: Colourful / Light / Dark / System. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "d717894c8194c3981cc142844a318616e444e5d64116388bb95a0ddafcf34aed"
+ "sha256": "deb0e13c538945af06c9dbdd3b47725b136dede9f669a2a54859bd56a071b668"
 }
