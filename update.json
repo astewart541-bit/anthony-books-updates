@@ -1,8 +1,8 @@
 {
- "versionCode": 35,
- "versionName": "5.2",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.2/AnthonyBooks-v5.2.apk",
- "notes": "Tax Autopilot now leads with one explicit card: TOTAL OWING TO GOVERNMENT, HST collected (2026 total and since Nov 9 registration), ITCs from reviewed receipts, HST net owing/refund, income tax est., CPP est., total breakdown, set aside saved and still to save. Same breakdown on the Tax tab. Nothing hidden in detail. Install as Update, do not uninstall.",
+ "versionCode": 36,
+ "versionName": "5.3",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.3/AnthonyBooks-v5.3.apk",
+ "notes": "Trip-log comparison vs QuickBooks: Oct 198 trips/5,636.08 km, Nov 156/8,098.26, Dec 125/8,385.35 = 479 trips/22,119.69 km, plus Sep Uber 270 km = 22,389.69 km reviewed (Highlander 5,906.08, Jeep 16,483.61). Added 72.23 km pending row for 4 unreviewed QuickBooks trips Dec 25-26. QB Sync shows monthly/vehicle/GPS comparison. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "48065afc5283b5442289ab114613e16d5785c30a45c555a9d44d8d8453c3dc63"
+ "sha256": "9eb0d4a3e79893504b56d76b46bc92bdf71e6ae121db4bc09f45862db0711aae"
 }
