@@ -1,8 +1,8 @@
 {
- "versionCode": 42,
- "versionName": "5.9",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v5.9/AnthonyBooks-v5.9.apk",
- "notes": "Smoother mileage counter: the live km now counts up consistently instead of jumpy. 10 updates a second, dead-reckoning between GPS fixes so the counting rate stays steady, corrections after a chunky GPS fix ease in over a few seconds, and the rate itself never changes suddenly. Still 2 decimals, never goes backwards, pauses when you stop, and saved trip km in your logs stays the exact GPS total. Install as Update, do not uninstall.",
+ "versionCode": 44,
+ "versionName": "6.1",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.1/AnthonyBooks-v6.1.apk",
+ "notes": "Real street map + full accessibility and contrast pass. Tracker spot, trip thumbnails, detail and full map show real OpenStreetMap street tiles natively (cached for offline, light offline fallback, never a black screen) with route, S/E markers and Open in Google Maps directions/pins. Accessibility: TalkBack descriptions on every button/map/card/field, logical focus order, headings, 48dp+ touch targets (56dp large mode), visible focus ring for switch/keyboard, large text to Huge 1.5x plus system font scale, captions/transcript for voice, reduced motion, one-handed bottom-reach Add/Search/Help, colour-blind safe labels and shapes (never colour-only). Contrast: WCAG ratios computed and tested in Self Test, darker text, stronger borders, orange/amber buttons darkened so white text passes AA, light-on-light text auto-darkened, high-contrast theme option (AAA body text where possible) in More > Accessibility with a live contrast report. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "edf3bfdd6aae79e149b3b9f6dfbd37d90b5fd8da74555503ccfb54a4e7f9a01c"
+ "sha256": "c4bcef58ea8398efbe22848899f3fd0b4ce22214e83f223b56645fa3da8fca02"
 }
