@@ -1,8 +1,8 @@
 {
- "versionCode": 31,
- "versionName": "4.8",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v4.8/AnthonyBooks-v4.8.apk",
- "notes": "Cleaner and easier: 4 bottom tabs (Home, Drive, Money, More) with grouped dropdown menus, Home shows today's profit, tax set-aside, tracking status and one-tap actions, Search everything at the top, star tools to pin them to Home, guided setup checklist, bigger simpler forms, professional navy/teal theme, and a plain-English What is this? button on every screen. All features and data kept. Install as Update, do not uninstall.",
+ "versionCode": 32,
+ "versionName": "4.9",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v4.9/AnthonyBooks-v4.9.apk",
+ "notes": "Better than QuickBooks for drivers + easier: 5 bottom tabs (Home, Drive, Money, Tax, More), essentials first with big buttons, advanced tools hidden in dropdowns, Home details behind 'More on Home'. New/deepened: Live Profit Meter (net $/hour and $/km after fuel + tax during a shift), Dead-Km Coach, Platform Scorecard (true $/hour), Tax Autopilot (daily set-aside + saved tracker), Receipt Autopilot, Vehicle True Cost, Shift Planner goal pacing, one-tap Year-End (readiness + T2125/HST pack). All 87 tools kept. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "825a6ec56edf6087e98c96c036935f5e374671bf0ed7efda4360a4780f0f9b73"
+ "sha256": "c01abe32f5c3d85c1509d4169d0ebb2d05920c80ebd37c380132ff6b4797006c"
 }
