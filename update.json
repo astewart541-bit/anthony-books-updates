@@ -1,8 +1,8 @@
 {
- "versionCode": 50,
- "versionName": "6.7",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.7/AnthonyBooks-v6.7.apk",
- "notes": "Fixes the receipt-scanner crash (broken splash image). NEW: Year-End Document \u2014 one PDF/HTML with every receipt + photo, km by vehicle/month, income by platform, HST and T2125 summary; share or print it from Tax > Year-End. Premium redesign: clean fintech look, white cards, navy header (Colourful still in Settings > Theme). Maps now show start/stop street addresses right on the pins, and failed lookups retry when you open the app. Decluttered: Home and section screens open slim, details behind 'More on Home' and collapsed groups \u2014 nothing removed, Search finds everything. Smoother: fewer repeat loads, throttled widget updates. Install as Update, do not uninstall.",
+ "versionCode": 51,
+ "versionName": "6.8",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.8/AnthonyBooks-v6.8.apk",
+ "notes": "NEW: File with H&R Block (Tax section) \u2014 NETFILE Auto-Prep prepares your T1/T2125 + annual HST from your records, builds a line-by-line worksheet for H&R Block Online plus the Year-End PDF with receipt photos for a Remote Tax Expert upload, and opens hrblock.ca. H&R Block has no public import, so you sign in and enter the lines yourself \u2014 the app never stores your SIN or passwords. Filing readiness checklist flags December summaries, Dec 31 odometers and unreviewed items. Note: 2026 NETFILE opens Feb 2027. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "86c75c8fe07cde71dde1d6df4ac8c70a43a735feda846de8610986e775f3a451"
+ "sha256": "a9e4de499c84a28322b9f6f4c675218b5940d72e456ba1703f595b628af5d084"
 }
