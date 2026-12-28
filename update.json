@@ -1,8 +1,8 @@
 {
- "versionCode": 52,
- "versionName": "6.9",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.9/AnthonyBooks-v6.9.apk",
- "notes": "FIX: Receipt scan OCR said 'no text' — camera/gallery photos are now turned upright (EXIF) before reading, the photo is cleaned up (grayscale, contrast, sharpening passes) with extra attempts and a rotation check, and the scanner now shows the real OCR error instead of a generic message. FIX: Average fuel use (L/100 km) is back — it now figures from odometer fill-up pairs when available, otherwise litres ÷ trip km overall and per vehicle, and says why if there isn't enough data (known case: 1,974.963 L ÷ 22,389.69 km = 8.82 L/100 km). Install as Update, do not uninstall.",
+ "versionCode": 53,
+ "versionName": "6.10",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.10/AnthonyBooks-v6.10.apk",
+ "notes": "FIX: App was sensing driving while parked \u2014 GPS drift (small position jumps and speed spikes while stopped) could start trips and creep the live km counter. Auto-start now requires actually moving at least 100 m from where the trip candidate began, with the distance agreeing with the speed; steps inside GPS accuracy don't count as movement; parked drift can't keep a trip alive, and tiny/short auto trips are voided instead of saved. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "2ebc2a16d3dbbb1e8a62a6baba5f516ac2b8de5b942768482702ca4c9bde4292"
+ "sha256": "1ef2d1a9af9541bd6ceaa76560789bb2d2a77a92275a0b8ce5a1e0f2a48d97c1"
 }
