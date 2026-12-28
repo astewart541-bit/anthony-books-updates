@@ -1,8 +1,8 @@
 {
- "versionCode": 48,
- "versionName": "6.5",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.5/AnthonyBooks-v6.5.apk",
- "notes": "Crash fix: v6.4 added start/stop address columns but did not bump the database version, so upgraded phones crashed reading trips. v6.5 migrates the database properly (v14), keeps all records, and adds a crash guard: a bad screen now shows Safe mode with Home/Self Test instead of crashing. Sidebar menu and GPS addresses are guarded too. Install as Update, do not uninstall \u2014 your data stays.",
+ "versionCode": 49,
+ "versionName": "6.6",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.6/AnthonyBooks-v6.6.apk",
+ "notes": "Fuel prices fixed: the Profit Meter showed $3.64/L because receipts without litres were counted in the spend but not the litres. Averages now use only receipts that record litres and a plausible price ($0.50-$3.00/L), and the Fuel screen shows the math. 86 of your real QuickBooks receipt photos are now IN the app on their expenses (matched by total, date, litres and station read from each photo). Year-end readiness no longer calls QuickBooks-reviewed receipts 'missing photo' - they count as photo on file in QuickBooks. Privacy policy link added under More > About & updates. Install as Update, do not uninstall - your data stays.",
  "mandatory": false,
- "sha256": "ebad1ffe6151670369a685a0f9236d59d3e2bd9fec76bef0d71a03ab86c23133"
+ "sha256": "02d547bbfef7ba63f27679192c6a30ff2db9a0b653a0c7488298b7b652f69591"
 }
