@@ -1,8 +1,8 @@
 {
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.20/AnthonyBooks-v6.20.apk",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.21/AnthonyBooks-v6.21.apk",
  "mandatory": false,
- "notes": "PHOTOS & CATEGORIES FIXED (v6.20) \u2014 (1) The 17 receipts that said 'no photo' were the recurring bills/estimates (insurance, Rogers, CAA, lease, car-wash plan, QuickBooks subscription) \u2014 and the statements for them were on file all along, so they're now ATTACHED: Wawanesa declaration on the insurance entries, Rogers bill on the Rogers entries, CAA billing on the CAA entries, a dated Valet receipt on every car-wash entry, and each QuickBooks invoice on its subscription entry. The Jeep purchase agreement + sales receipt are filed under Documents. (2) Photo counts are now honest: photo/document in app / in QuickBooks only / no photo needed / truly missing \u2014 filing readiness passes when nothing real is missing. Only 2 records still have no document anywhere: the lease entries (no lease document was ever pulled). (3) Every category re-checked against the QuickBooks export, row by row \u2014 all match. Install as Update, do not uninstall.",
- "sha256": "07214edc845410d6c0fb46c48430460427c5c864ea55b5fc622aa3883e81c744",
- "versionCode": 63,
- "versionName": "6.20"
+ "notes": "FULL RE-TEST (v6.21) \u2014 (1) New Tax \u2192 Validate Data: a deep check of every record on your phone \u2014 categories vs the QuickBooks records (any mismatch named), amounts/HST/dates sane, duplicates, income vs the platform summaries, trip km buckets, fuel log = fuel expenses, photo/document counts, odometer order, HST arithmetic, and tax totals agreed three ways (Year-End = H&R Block worksheet = P&L). Fix buttons where a safe fix exists. The same checks also run inside Self Test. (2) Gig detection fixed: it now counts real foreground time (30 s+ in the last 2 h), the app you spend the most time in wins (a quick DoorDash peek can no longer flip an Uber shift), it expires after 15 min so it never fires when you're not on any app, and Uber trips are never auto-labelled Delivery \u2014 you'll be asked once, Rides or Delivery, and it remembers. Install as Update, do not uninstall.",
+ "sha256": "637e89e4661f9e6d854a8ee1d04c33695c5d478e7eed0f46d09c80611c148318",
+ "versionCode": 64,
+ "versionName": "6.21"
 }
