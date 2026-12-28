@@ -1,8 +1,8 @@
 {
- "versionCode": 51,
- "versionName": "6.8",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.8/AnthonyBooks-v6.8.apk",
- "notes": "NEW: File with H&R Block (Tax section) \u2014 NETFILE Auto-Prep prepares your T1/T2125 + annual HST from your records, builds a line-by-line worksheet for H&R Block Online plus the Year-End PDF with receipt photos for a Remote Tax Expert upload, and opens hrblock.ca. H&R Block has no public import, so you sign in and enter the lines yourself \u2014 the app never stores your SIN or passwords. Filing readiness checklist flags December summaries, Dec 31 odometers and unreviewed items. Note: 2026 NETFILE opens Feb 2027. Install as Update, do not uninstall.",
+ "versionCode": 52,
+ "versionName": "6.9",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.9/AnthonyBooks-v6.9.apk",
+ "notes": "FIX: Receipt scan OCR said 'no text' — camera/gallery photos are now turned upright (EXIF) before reading, the photo is cleaned up (grayscale, contrast, sharpening passes) with extra attempts and a rotation check, and the scanner now shows the real OCR error instead of a generic message. FIX: Average fuel use (L/100 km) is back — it now figures from odometer fill-up pairs when available, otherwise litres ÷ trip km overall and per vehicle, and says why if there isn't enough data (known case: 1,974.963 L ÷ 22,389.69 km = 8.82 L/100 km). Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "a9e4de499c84a28322b9f6f4c675218b5940d72e456ba1703f595b628af5d084"
+ "sha256": "2ebc2a16d3dbbb1e8a62a6baba5f516ac2b8de5b942768482702ca4c9bde4292"
 }
