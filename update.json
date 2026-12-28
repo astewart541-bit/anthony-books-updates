@@ -1,8 +1,8 @@
 {
- "versionCode": 49,
- "versionName": "6.6",
- "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.6/AnthonyBooks-v6.6.apk",
- "notes": "Fuel prices fixed: the Profit Meter showed $3.64/L because receipts without litres were counted in the spend but not the litres. Averages now use only receipts that record litres and a plausible price ($0.50-$3.00/L), and the Fuel screen shows the math. 86 of your real QuickBooks receipt photos are now IN the app on their expenses (matched by total, date, litres and station read from each photo). Year-end readiness no longer calls QuickBooks-reviewed receipts 'missing photo' - they count as photo on file in QuickBooks. Privacy policy link added under More > About & updates. Install as Update, do not uninstall - your data stays.",
+ "versionCode": 50,
+ "versionName": "6.7",
+ "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/v6.7/AnthonyBooks-v6.7.apk",
+ "notes": "Fixes the receipt-scanner crash (broken splash image). NEW: Year-End Document \u2014 one PDF/HTML with every receipt + photo, km by vehicle/month, income by platform, HST and T2125 summary; share or print it from Tax > Year-End. Premium redesign: clean fintech look, white cards, navy header (Colourful still in Settings > Theme). Maps now show start/stop street addresses right on the pins, and failed lookups retry when you open the app. Decluttered: Home and section screens open slim, details behind 'More on Home' and collapsed groups \u2014 nothing removed, Search finds everything. Smoother: fewer repeat loads, throttled widget updates. Install as Update, do not uninstall.",
  "mandatory": false,
- "sha256": "02d547bbfef7ba63f27679192c6a30ff2db9a0b653a0c7488298b7b652f69591"
+ "sha256": "86c75c8fe07cde71dde1d6df4ac8c70a43a735feda846de8610986e775f3a451"
 }
