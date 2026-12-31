@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Driver Books Canada — Mileage that logs itself, and a tax pack that's ready for the CRA</title>
+<meta name="description" content="Driver Books Canada is the bookkeeping app for Canadian Uber, DoorDash and Instacart drivers: automatic GPS mileage, receipt scanning, HST tracked all year, and a one-tap year-end tax pack. Free unlimited logging.">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif; background:#071a26; color:#eef7f7; line-height:1.55; }
+a { color:#2dd4bf; }
+.wrap { max-width:880px; margin:0 auto; padding:0 20px; }
+header.site { background:linear-gradient(155deg,#04323a 0%,#00595f 46%,#00796b 100%); padding:26px 0 34px; }
+.wordmark { line-height:1.05; }
+.wordmark .l1 { font-size:1.7rem; font-weight:800; letter-spacing:.5px; color:#fff; }
+.wordmark .l2 { font-size:.95rem; font-weight:700; letter-spacing:6.5px; color:#ffd54f; }
+.pill { display:inline-block; background:#e53935; color:#fff; font-weight:800; font-size:.72rem; letter-spacing:1px; padding:5px 12px; border-radius:999px; margin-top:12px; }
+nav.top { background:#05222e; position:sticky; top:0; z-index:10; border-bottom:1px solid #1c4a63; }
+nav.top .wrap { display:flex; gap:18px; overflow-x:auto; padding-top:10px; padding-bottom:10px; }
+nav.top a { color:#cfe8ea; text-decoration:none; font-weight:700; font-size:.92rem; white-space:nowrap; }
+nav.top a:hover { color:#2dd4bf; }
+.hero { background:linear-gradient(155deg,#04323a 0%,#00595f 46%,#00796b 100%); padding:10px 0 40px; }
+.kicker { color:#2dd4bf; font-weight:800; letter-spacing:1.6px; font-size:.8rem; text-transform:uppercase; }
+h1 { font-size:2.35rem; line-height:1.14; font-weight:800; color:#fff; margin-top:10px; }
+h1 .a { color:#2dd4bf; } h1 .b { color:#ffd54f; }
+.sub { font-size:1.13rem; color:#d7f0f2; margin-top:14px; }
+.sub strong { color:#fff; }
+.cta-row { margin-top:24px; display:flex; flex-wrap:wrap; gap:12px; }
+.btn { display:inline-block; padding:14px 24px; border-radius:12px; text-decoration:none; font-weight:800; font-size:1rem; }
+.btn-primary { background:#0d9488; color:#fff; }
+.btn-apk { background:#ffd54f; color:#04323a; }
+.install-note { margin-top:10px; font-size:.9rem; color:#b7d3dd; }
+section { padding:38px 0 6px; }
+h2 { font-size:1.65rem; color:#fff; margin-bottom:8px; }
+h2 .a { color:#2dd4bf; } h2 .b { color:#ffd54f; }
+.lede { color:#cfe8ea; margin-bottom:18px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; }
+.card { background:#0d2b3d; border:1px solid #1c4a63; border-radius:16px; padding:18px; }
+.card h3 { color:#fff; font-size:1.05rem; margin-bottom:6px; }
+.card p { color:#cfe8ea; font-size:.95rem; }
+.chip { display:inline-block; width:26px; height:26px; border-radius:50%; color:#04323a; font-weight:800; text-align:center; line-height:26px; margin-bottom:10px; }
+table.price { width:100%; border-collapse:collapse; background:#0d2b3d; border:1px solid #1c4a63; border-radius:16px; overflow:hidden; }
+table.price th, table.price td { padding:11px 14px; text-align:left; font-size:.95rem; border-bottom:1px solid #1c4a63; vertical-align:top; }
+table.price tr:last-child th, table.price tr:last-child td { border-bottom:none; }
+table.price th { color:#fff; width:62%; font-weight:600; }
+table.price td { text-align:center; font-weight:800; }
+.yes { color:#2dd4bf; } .no { color:#5b7d89; }
+.price-head { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:14px; }
+.price-box { border-radius:16px; padding:18px; border:1px solid #1c4a63; background:#0d2b3d; }
+.price-box.premium { border-color:#ffd54f; }
+.price-box .amount { font-size:1.8rem; font-weight:800; color:#fff; }
+.price-box .per { color:#b7d3dd; font-size:.9rem; }
+.videos { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; }
+.vcard { background:#0d2b3d; border:1px solid #1c4a63; border-radius:16px; padding:14px; text-align:center; }
+.vcard video { width:100%; max-width:300px; aspect-ratio:9/16; background:#000; border-radius:12px; }
+.vcard h3 { color:#fff; font-size:1rem; margin-top:12px; }
+.vcard p { color:#cfe8ea; font-size:.9rem; }
+.tester { background:#ffffff; color:#06323a; border-radius:20px; padding:26px; margin-top:6px; }
+.tester .kicker { color:#c62828; }
+.tester h2 { color:#06323a; }
+.tester p { color:#23434b; margin-top:8px; }
+.reward { margin-top:14px; background:#e8f6f3; border:2px solid #0d9488; border-radius:12px; padding:12px 16px; font-size:1.1rem; font-weight:800; color:#065f56; }
+.tester .btn { margin-top:16px; }
+.svc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; }
+.svc .amount { font-size:2rem; font-weight:800; color:#ffd54f; }
+.svc .per { color:#b7d3dd; font-size:.9rem; }
+.fineprint { color:#b7d3dd; font-size:.88rem; margin-top:14px; }
+details { background:#0d2b3d; border:1px solid #1c4a63; border-radius:12px; padding:14px 18px; margin-bottom:10px; }
+summary { cursor:pointer; font-weight:700; color:#fff; }
+details p { color:#cfe8ea; margin-top:8px; font-size:.95rem; }
+footer { margin-top:44px; background:linear-gradient(155deg,#04323a,#00595f); padding:28px 0 34px; }
+footer p { color:#b7d3dd; font-size:.88rem; margin-top:8px; }
+footer strong { color:#eafaf7; }
+@media (max-width:560px){ h1{font-size:1.9rem;} table.price th{width:55%;} }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="wordmark"><div class="l1">DRIVER BOOKS</div><div class="l2">CANADA</div></div>
+    <span class="pill">FREE BETA &middot; NOW TESTING</span>
+  </div>
+</header>
+
+<nav class="top"><div class="wrap">
+  <a href="#features">Features</a>
+  <a href="#videos">Watch</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#testers">Test Drivers</a>
+  <a href="#tax-service">Tax Service</a>
+  <a href="#faq">FAQ</a>
+</div></nav>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="kicker">Built by a Canadian driver</p>
+    <h1>Mileage that <span class="a">logs itself</span> &mdash; and a tax pack that&rsquo;s <span class="b">ready for the CRA</span>.</h1>
+    <p class="sub">The bookkeeping app built for Canadian <strong>Uber, DoorDash and Instacart</strong> drivers. It tracks your kilometres automatically, scans your receipts, keeps your HST straight all year, and builds your year-end tax pack in one tap.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#testers">Join the test team</a>
+      <a class="btn btn-apk" href="https://github.com/astewart541-bit/anthony-books-updates/releases/download/driver-v3.22/DriverBooksCanada-v3.22.apk">Download for Android (direct APK)</a>
+    </div>
+    <p class="install-note">Direct download, version 3.22 public beta &middot; 20.5 MB &middot; Android. Android will ask you to allow installs from your browser &mdash; that&rsquo;s normal for a direct download. Coming to Google Play once the closed test is done.</p>
+  </div>
+</div>
+
+<main class="wrap">
+
+<section id="features">
+  <h2>Everything a driver&rsquo;s books need &mdash; <span class="a">handled as you drive</span></h2>
+  <p class="lede">No shoebox of receipts. No spreadsheet in April. No guessing what you owe.</p>
+  <div class="grid">
+    <div class="card"><span class="chip" style="background:#2dd4bf;">&#10003;</span><h3>Automatic GPS mileage</h3><p>Starts when you drive, saves when you park &mdash; no start/stop button to remember. Every trip lands in your log with start and end addresses, time and distance.</p></div>
+    <div class="card"><span class="chip" style="background:#ffd54f;">&#10003;</span><h3>Receipts by photo</h3><p>Snap a photo of any receipt &mdash; the app reads the total and the HST for you, and keeps the photo attached to the expense. <em>(Scanning is a Premium feature.)</em></p></div>
+    <div class="card"><span class="chip" style="background:#66bb6a;">&#10003;</span><h3>Income &amp; expenses, organized all year</h3><p>Every platform, every category, sorted as you go. Fuel log with litres, cost per kilometre and L/100 km built in.</p></div>
+    <div class="card"><span class="chip" style="background:#ffa726;">&#10003;</span><h3>HST tracked as you go</h3><p>What you collected vs. what you can claim back &mdash; visible all year long, at your province&rsquo;s rate.</p></div>
+    <div class="card"><span class="chip" style="background:#ba68c8;">&#10003;</span><h3>One-tap year-end tax pack</h3><p>Business km and business-use %, income by app, expenses by category, and your HST worksheet &mdash; ready to hand to whoever files your return. <em>(Premium.)</em></p></div>
+    <div class="card"><span class="chip" style="background:#4fc3f7;">&#10003;</span><h3>Private by design</h3><p>No account, no ads. Your records stay on your phone. The app even runs its own Self Test and fixes most problems itself.</p></div>
+  </div>
+</section>
+
+<section id="videos">
+  <h2>See it <span class="a">in action</span></h2>
+  <p class="lede">Three short demos &mdash; about a minute each.</p>
+  <div class="videos">
+    <div class="vcard">
+      <video controls preload="none" playsinline src="https://github.com/astewart541-bit/anthony-books-updates/releases/download/site-videos/driver-books-demo-1-mileage.mp4"></video>
+      <h3>1 &middot; Mileage that logs itself</h3><p>Start driving and the trip logs itself &mdash; watch it happen.</p>
+    </div>
+    <div class="vcard">
+      <video controls preload="none" playsinline src="https://github.com/astewart541-bit/anthony-books-updates/releases/download/site-videos/driver-books-demo-2-receipt.mp4"></video>
+      <h3>2 &middot; Receipts by photo</h3><p>Snap a gas receipt; the app reads the total, the HST and the litres.</p>
+    </div>
+    <div class="vcard">
+      <video controls preload="none" playsinline src="https://github.com/astewart541-bit/anthony-books-updates/releases/download/site-videos/driver-books-demo-3-taxpack.mp4"></video>
+      <h3>3 &middot; The year-end tax pack</h3><p>One tap builds the pack your tax preparer actually wants.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2>Free to log. <span class="b">Premium for tax time.</span></h2>
+  <p class="lede">Logging is free and unlimited &mdash; nobody should pay to write down a trip. Premium is what your records become at tax time.</p>
+  <div class="price-head">
+    <div class="price-box"><h3>Free</h3><div class="amount">$0</div><div class="per">forever &middot; unlimited logging</div></div>
+    <div class="price-box premium"><h3>Premium</h3><div class="amount">$39.99<span class="per">/year</span></div><div class="per">or $4.99/month &middot; CAD &middot; through Google Play at launch</div></div>
+  </div>
+  <table class="price">
+    <tr><th>Automatic GPS mileage &amp; trip log (addresses, maps, Business/Personal)</th><td class="yes">Free</td><td class="yes">&#10003;</td></tr>
+    <tr><th>Unlimited trips, income and expense entries &mdash; no monthly cap</th><td class="yes">Free</td><td class="yes">&#10003;</td></tr>
+    <tr><th>Income by platform &amp; expenses by category, fuel log</th><td class="yes">Free</td><td class="yes">&#10003;</td></tr>
+    <tr><th>HST basics &mdash; collected vs paid totals</th><td class="yes">Free</td><td class="yes">&#10003;</td></tr>
+    <tr><th>Basic reports &amp; CSV export, backup on your phone, Self Test</th><td class="yes">Free</td><td class="yes">&#10003;</td></tr>
+    <tr><th>Receipt scanning (OCR) &amp; photo archive</th><td class="no">&mdash;</td><td class="yes">Premium</td></tr>
+    <tr><th>HST return worksheet</th><td class="no">&mdash;</td><td class="yes">Premium</td></tr>
+    <tr><th>T2125 year-end tax pack &amp; Tax Autopilot</th><td class="no">&mdash;</td><td class="yes">Premium</td></tr>
+    <tr><th>Statement import (bank / platform PDF &amp; CSV)</th><td class="no">&mdash;</td><td class="yes">Premium</td></tr>
+    <tr><th>Multiple vehicles &amp; driver profiles</th><td class="no">&mdash;</td><td class="yes">Premium</td></tr>
+    <tr><th>Google Drive auto-backup &amp; full reports suite</th><td class="no">&mdash;</td><td class="yes">Premium</td></tr>
+  </table>
+  <p class="fineprint">Everyone who installs during the free beta keeps Premium free. Test drivers keep Premium free for life &mdash; see below.</p>
+</section>
+
+<section id="testers">
+  <div class="tester">
+    <p class="kicker">Test drivers wanted</p>
+    <h2>Help test the app before it hits Google Play</h2>
+    <p>Google requires a 14-day closed test with real drivers before a new app can launch. Join the test and drive your real shifts &mdash; the app does the bookkeeping while you work.</p>
+    <div class="reward">Testers keep Premium free for life.</div>
+    <p>Tap the button and send the email it opens &mdash; tell us your name, what you drive, and which apps you run. We&rsquo;ll reply with your test invite and the install steps.</p>
+    <a class="btn btn-primary" href="mailto:anthony-muse-9343@muse.ai?subject=Driver%20Books%20tester&amp;body=Name%3A%0D%0AWhat%20I%20drive%3A%0D%0AApps%20I%20run%20(Uber%20%2F%20DoorDash%20%2F%20Instacart%20%2F%20other)%3A%0D%0AAndroid%20phone%20model%3A">Email us to join the test team</a>
+  </div>
+</section>
+
+<section id="tax-service">
+  <h2>Prefer a human to finish it? <span class="a">The tax service.</span></h2>
+  <p class="lede">The app keeps your records all year. If you&rsquo;d rather hand the year-end to a person, the same driver behind the app will organize your books into a pack your filer can use as-is.</p>
+  <div class="svc-grid">
+    <div class="card svc"><h3>Quick Cleanup</h3><div class="amount">$99</div><div class="per">one-time</div><p>1 platform, 1 vehicle: income sorted by month, receipts sorted by category, odometers logged, 1-page summary.</p></div>
+    <div class="card svc"><h3>Full Tax-Ready Pack</h3><div class="amount">$179</div><div class="per">one-time</div><p>Up to 4 platforms combined, business km &amp; business-use % worked out, HST collected vs paid, missing-item list, accountant-ready pack (PDF + spreadsheet).</p></div>
+    <div class="card svc"><h3>Monthly Care</h3><div class="amount">$49<span class="per">/month</span></div><div class="per">ongoing</div><p>Send receipts monthly; mileage &amp; HST kept current; a monthly &ldquo;set aside for tax&rdquo; number; year-end pack included.</p></div>
+  </div>
+  <p class="fineprint">Add-ons when they apply: +$30 extra vehicle &middot; +$79 extra year &middot; +$50 rush (48 hours). Driver Books app setup is free for service clients. Payment by e-transfer (50% to hold your spot, balance when your pack is ready) or card link.</p>
+  <p class="fineprint"><strong style="color:#eafaf7;">About filing fees:</strong> our fee covers preparing your records. Filing the return itself is separate &mdash; most clients self-file with H&amp;R Block&rsquo;s Self Employed plan (about $60&ndash;70), which you pay directly to H&amp;R Block, on top of our fee. No surprises.</p>
+  <p style="margin-top:16px;"><a class="btn btn-primary" href="mailto:anthony-muse-9343@muse.ai?subject=Driver%20Books%20tax%20service&amp;body=Name%3A%0D%0AApps%20I%20drive%20for%3A%0D%0AWhat%20I%20need%20help%20with%3A">Ask about the tax service</a></p>
+</section>
+
+<section id="faq">
+  <h2>Questions</h2>
+  <details><summary>Is it only for Android?</summary><p>Yes, for now. An iPhone version is on the list once the Android launch is proven.</p></details>
+  <details><summary>Is my data private?</summary><p>Your records stay on your phone. There&rsquo;s no account to create and no ads. Backups go to your own phone storage or your own Google Drive &mdash; see the <a href="privacy-policy.html">privacy policy</a>.</p></details>
+  <details><summary>Is this tax advice?</summary><p>No. The app and the service organize your records and prepare your numbers. They don&rsquo;t replace a tax professional, and final figures should be confirmed with CRA or an accountant.</p></details>
+  <details><summary>Something isn&rsquo;t working &mdash; what do I do?</summary><p>Run the app&rsquo;s built-in Self Test first &mdash; it finds and fixes most problems itself. Still stuck? Email <a href="mailto:anthony-muse-9343@muse.ai">anthony-muse-9343@muse.ai</a>.</p></details>
+  <details><summary>What about refunds?</summary><p>App purchases through Google Play follow Google Play&rsquo;s refund policy. For the tax service, talk to us &mdash; if we haven&rsquo;t started your pack, you&rsquo;re not charged for work that wasn&rsquo;t done.</p></details>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="wordmark"><div class="l1" style="font-size:1.25rem;">DRIVER BOOKS</div><div class="l2" style="font-size:.75rem;">CANADA</div></div>
+    <p><strong>Support:</strong> <a href="mailto:anthony-muse-9343@muse.ai">anthony-muse-9343@muse.ai</a> &middot; <strong>Privacy:</strong> <a href="privacy-policy.html">Privacy policy</a></p>
+    <p>Android &middot; No account &middot; No ads &middot; Your records stay on your phone.</p>
+    <p>General information only &mdash; not tax advice. Driver Books Canada is not affiliated with Uber, DoorDash, Instacart, H&amp;R Block or the Canada Revenue Agency.</p>
+    <p>&copy; 2026 Driver Books Canada.</p>
+  </div>
+</footer>
+
+</body>
+</html>
