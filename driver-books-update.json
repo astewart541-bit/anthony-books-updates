@@ -2,7 +2,7 @@
   "apkUrl": "https://github.com/astewart541-bit/anthony-books-updates/releases/download/driver-v3.50/DriverBooksCanada-v3.50.apk",
   "mandatory": false,
   "notes": "Public beta scrub: no city-specific staging venues, guidance or examples, no personal records or identifiers, no device owner names, no account numbers, no receipts and no tax totals in sample data.",
-  "sha256": "7a9c49d0fd22ba2fab66159b53f2fa347902ad24f984fc2e977ef66b86141c83",
+  "sha256": "6338868e040679b7a7cfb958c0f34346a74faa999d91d7e7dee18dbc8470e8d4",
   "versionCode": 71,
   "versionName": "3.50"
 }
